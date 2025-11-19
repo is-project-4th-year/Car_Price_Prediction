@@ -1,0 +1,109 @@
+# Python
+.venv/
+env/
+venv/
+*.py[cod]
+__pycache__/
+pip-wheel-metadata/
+*.egg-info/
+build/
+dist/
+*.egg
+
+# Virtual env activation scripts (Windows Powershell)
+.venv\Scripts\Activate.ps1
+
+# IDEs / editors
+.vscode/
+.idea/
+
+# Logs and reports
+*.log
+backend.log
+npm-debug.log
+yarn-error.log
+coverage/
+.coverage
+
+# Test caches
+.pytest_cache/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Secrets / env
+.env
+frontend/.env
+
+# Python data/model files (omit if you want to track them)
+*.pkl
+*.joblib
+*.h5
+*.sav
+*.xlsx
+
+# Frontend/node
+frontend/node_modules/
+frontend/dist/
+frontend/.cache
+
+# Misc
+*.swp
+
+# Ignore virtual environments (anywhere)
+**/.venv/
+**/env/
+**/venv/
+
+# Common Python ignores
+*.py[cod]
+__pycache__/
+pip-wheel-metadata/
+*.egg-info/
+build/
+dist/
+*.egg
+
+# Virtual env activation scripts (Windows Powershell)
+**/.venv/Scripts/Activate.ps1
+
+# IDEs / editors (anywhere)
+**/.vscode/
+**/.idea/
+**/.cursor/
+
+# Logs and reports
+*.log
+**/backend.log
+npm-debug.log
+yarn-error.log
+coverage/
+.coverage
+
+# Test caches
+.pytest_cache/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Secrets / env (anywhere)
+**/.env
+frontend/.env
+
+# Data / model files (ignore everywhere; remove if you want to track)
+**/*.pkl
+**/*.joblib
+**/*.h5
+**/*.sav
+**/*.xlsx
+
+# Frontend / Node
+frontend/node_modules/
+frontend/dist/
+frontend/.cache
+**/node_modules/
+
+# Misc
+*.swp
