@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - AutovalueKenya</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="/"
+                    style="font-weight: 800; font-size: 1.5rem; text-decoration: none; background: linear-gradient(to right, #818cf8, #f472b6); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">AutovalueKenya</a>
+                <div class="nav-links">
+                    <a href="/" class="nav-link">Home</a>
+                    <a href="/estimation" class="nav-link">Estimator</a>
+                    <a href="/admin" class="nav-link active">Admin</a>
+                    <a href="/about" class="nav-link">About</a>
+                    <button id="themeToggle" class="theme-toggle">🌙</button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <h2 style="margin-top: 2rem;">Dashboard Overview</h2>
+
+        <!-- Top Row: Key Stats -->
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-value" id="totalEstimations">0</div>
+                <div class="stat-label">Total Estimations</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value" id="avgPrice">KES 0</div>
+                <div class="stat-label">Average Valuation</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value" id="mostPopularMake">-</div>
+                <div class="stat-label">Most Popular Make</div>
+            </div>
+        </div>
+
+        <!-- Middle Row: Chart -->
+        <div id="chartContainer" class="glass-card" style="margin-top: 2rem;">
+            <h3>Popular Makes Analysis</h3>
+            <!-- Canvas will be appended here -->
+        </div>
+
+        <!-- Bottom Row: System Status & Notes -->
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-top: 2rem;">
+            <div class="glass-card" style="margin: 0;">
+                <h3>System Status</h3>
+                <div style="display: flex; align-items: center; gap: 0.5rem; margin-top: 1rem;">
+                    <div style="width: 10px; height: 10px; background: #34d399; border-radius: 50%;"></div>
+                    <span>Backend API: <strong style="color: #34d399;">Online</strong></span>
+                </div>
+                <div style="display: flex; align-items: center; gap: 0.5rem; margin-top: 0.5rem;">
+                    <div style="width: 10px; height: 10px; background: #34d399; border-radius: 50%;"></div>
+                    <span>Model Status: <strong style="color: #34d399;">Loaded</strong></span>
+                </div>
+            </div>
+
+            <div class="glass-card" style="margin: 0;">
+                <h3>Admin Note</h3>
+                <p style="color: #94a3b8; font-size: 0.9rem; margin-top: 1rem;">
+                    This dashboard displays real-time statistics from the current session.
+                    For persistent data storage, a database integration would be required.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 AutovalueKenya. Developed by Austin Wangahu.</p>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

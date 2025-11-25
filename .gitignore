@@ -1,0 +1,39 @@
+# Dependencies
+**/node_modules/
+**/venv/
+**/.env
+
+# Python
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+**/*.pyd
+**/.Python
+**/pip-log.txt
+**/pip-delete-this-directory.txt
+**/.local/
+**/.cache/
+
+# Node.js
+**/npm-debug.log*
+**/yarn-debug.log*
+**/yarn-error.log*
+
+# System Files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+**/*.log
+
+# Build outputs
+**/dist/
+**/build/
+**/coverage/
